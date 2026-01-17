@@ -1,0 +1,373 @@
+.page {
+  padding-top: 100px;
+  min-height: 100vh;
+}
+
+.notFound {
+  text-align: center;
+  padding: 6rem 2rem;
+}
+
+.notFound h1 {
+  margin-bottom: 1rem;
+}
+
+.notFound p {
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+}
+
+.header {
+  padding: 1.5rem 4%;
+  border-bottom: 1px solid var(--border);
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+.backLink:hover {
+  color: var(--accent);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 4%;
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 3rem;
+}
+
+.gallery {
+  grid-column: span 2;
+}
+
+.mainImage {
+  position: relative;
+  height: 500px;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.mainImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.imageOverlay {
+  position: absolute;
+  top: 1.5rem;
+  left: 1.5rem;
+}
+
+.badge {
+  padding: 0.5rem 1rem;
+  background: var(--accent);
+  color: var(--primary);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.thumbnails {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.thumbnail {
+  height: 100px;
+  overflow: hidden;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: border-color 0.3s ease;
+}
+
+.thumbnail:hover {
+  border-color: var(--accent);
+}
+
+.thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.content {
+  display: contents;
+}
+
+.mainContent {
+  grid-column: 1;
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 1rem;
+}
+
+.mainContent h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.price {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 500;
+  color: var(--accent);
+  margin-bottom: 2rem;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  padding: 2rem;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  margin-bottom: 2rem;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.feature svg {
+  color: var(--accent);
+}
+
+.featureValue {
+  display: block;
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.featureLabel {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.section {
+  margin-bottom: 2rem;
+}
+
+.section h3 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.section p {
+  color: var(--text-muted);
+  line-height: 1.8;
+}
+
+.amenities {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+}
+
+.amenity {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.amenity svg {
+  color: var(--accent);
+}
+
+.sidebar {
+  grid-column: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.contactCard {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  padding: 2rem;
+}
+
+.contactCard h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.contactCard p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+.contactActions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.whatsappBtn {
+  width: 100%;
+  background: #25D366;
+}
+
+.whatsappBtn:hover {
+  background: #128C7E;
+}
+
+.shareCard {
+  display: flex;
+  gap: 1rem;
+}
+
+.shareCard button {
+  flex: 1;
+}
+
+.agentCard {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  padding: 1.5rem;
+}
+
+.agentCard h4 {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.agentInfo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.agentLogo {
+  width: 50px;
+  height: 50px;
+  border: 2px solid var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.agentInfo strong {
+  display: block;
+  font-size: 1rem;
+}
+
+.agentInfo span {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.similar {
+  background: var(--secondary);
+  padding: 4rem 4%;
+  margin-top: 2rem;
+}
+
+.similarContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.similar h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.similarGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+@media (max-width: 1024px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery {
+    grid-column: 1;
+  }
+
+  .content {
+    display: block;
+  }
+
+  .sidebar {
+    margin-top: 2rem;
+  }
+
+  .features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .similarGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .mainImage {
+    height: 300px;
+  }
+
+  .thumbnails {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .mainContent h1 {
+    font-size: 1.75rem;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .amenities {
+    grid-template-columns: 1fr;
+  }
+
+  .contactActions {
+    grid-template-columns: 1fr;
+  }
+
+  .similarGrid {
+    grid-template-columns: 1fr;
+  }
+}
