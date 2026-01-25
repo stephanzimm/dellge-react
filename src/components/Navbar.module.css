@@ -135,6 +135,9 @@
 }
 
 .adminLink {
+  display: flex !important;
+  align-items: center;
+  gap: 0.4rem;
   color: var(--accent) !important;
 }
 

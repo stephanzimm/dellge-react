@@ -1,6 +1,6 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { Navbar, Footer, WhatsAppButton } from './components';
-import { HomePage, PropertiesPage, PropertyDetailPage, AdminPage } from './pages';
+import { HomePage, PropertiesPage, PropertyDetailPage, AdminPage, LeadsAdminPage, AgentsAdminPage } from './pages';
 
 function App() {
   return (
@@ -13,6 +13,8 @@ function App() {
             <Route path="/propiedades" element={<PropertiesPage />} />
             <Route path="/propiedad/:id" element={<PropertyDetailPage />} />
             <Route path="/admin" element={<AdminPage />} />
+            <Route path="/admin/leads" element={<LeadsAdminPage />} />
+            <Route path="/admin/agentes" element={<AgentsAdminPage />} />
             {/* Placeholder routes */}
             <Route path="/tasaciones" element={<PlaceholderPage title="Tasaciones" />} />
             <Route path="/nosotros" element={<PlaceholderPage title="Quiénes Somos" />} />

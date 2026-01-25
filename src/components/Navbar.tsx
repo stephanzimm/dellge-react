@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, Phone } from 'lucide-react';
+import { Menu, X, Phone, Settings } from 'lucide-react';
 import styles from './Navbar.module.css';
 import dellgeLogo from '../assets/dellge-logo.png';
 
@@ -41,7 +41,7 @@ export function Navbar() {
         <li><Link to="/propiedades?operacion=venta">Ventas</Link></li>
         <li><Link to="/tasaciones">Tasaciones</Link></li>
         <li><Link to="/nosotros">Nosotros</Link></li>
-        <li><Link to="/admin" className={styles.adminLink}>Admin</Link></li>
+        <li><Link to="/admin" className={styles.adminLink}><Settings size={16} /> Admin</Link></li>
       </ul>
 
       <div className={styles.navContact}>

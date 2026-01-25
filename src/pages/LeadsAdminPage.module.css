@@ -1,0 +1,175 @@
+.contactCell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.contactCell strong {
+  font-weight: 500;
+}
+
+.contactInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.sourceTag {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  background: var(--secondary);
+  border: 1px solid var(--border);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.propertyLink {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--accent);
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.propertyLink:hover {
+  color: var(--text);
+}
+
+.noProperty {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+.agentSelect {
+  padding: 0.35rem 0.5rem;
+  background: var(--secondary);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-size: 0.85rem;
+  cursor: pointer;
+  min-width: 120px;
+}
+
+.date {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* Detail Modal */
+.detailGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.detailItem label {
+  display: block;
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.25rem;
+}
+
+.detailItem p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.messageSection,
+.propertySection {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: var(--secondary);
+  border: 1px solid var(--border);
+}
+
+.messageSection label,
+.propertySection label,
+.notesSection label {
+  display: block;
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+}
+
+.messageSection p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.notesSection {
+  margin-bottom: 1.5rem;
+}
+
+.notes {
+  padding: 1rem;
+  background: var(--secondary);
+  border: 1px solid var(--border);
+  margin-bottom: 0.75rem;
+}
+
+.notes p {
+  margin: 0;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.9rem;
+}
+
+.notes p:last-child {
+  border-bottom: none;
+}
+
+.noNotes {
+  color: var(--text-muted);
+  font-style: italic;
+  margin-bottom: 0.75rem;
+}
+
+.addNote {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.addNote input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  background: var(--secondary);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-size: 0.9rem;
+}
+
+.addNote input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.timestamps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+@media (max-width: 768px) {
+  .detailGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .addNote {
+    flex-direction: column;
+  }
+}

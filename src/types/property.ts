@@ -39,6 +39,7 @@ export interface Property {
   images: PropertyImage[];
   isFeatured: boolean;
   isOpportunity: boolean;
+  agentId?: string;
   createdAt: string;
   updatedAt: string;
 }

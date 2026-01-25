@@ -277,6 +277,16 @@ h1, h2, h3, h4, h5, h6 {
   color: white;
 }
 
+.badge-info {
+  background: #3b82f6;
+  color: white;
+}
+
+.badge-accent {
+  background: var(--accent);
+  color: var(--primary);
+}
+
 .badge-outline {
   background: transparent;
   border: 1px solid var(--border);

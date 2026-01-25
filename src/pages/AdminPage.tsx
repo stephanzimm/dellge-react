@@ -4,6 +4,7 @@ import {
   Plus, Edit, Trash2, Eye, Star, TrendingUp, Search,
   Home, Building, Key, DollarSign, X, Check
 } from 'lucide-react';
+import { AdminNav } from '../components';
 import { usePropertyStore } from '../store/propertyStore';
 import type { Property, PropertyFormData, PropertyType, OperationType } from '../types/property';
 import { propertyTypes } from '../data/mockProperties';
@@ -143,6 +144,7 @@ export function AdminPage() {
 
   return (
     <div className={styles.page}>
+      <AdminNav />
       <div className={styles.header}>
         <div className={styles.headerContent}>
           <h1>Panel de Administración</h1>
