@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   Plus, Search, X, Check, Phone, Mail, MessageSquare,
-  User, Calendar, Filter, ChevronDown, Building
+  User, Building
 } from 'lucide-react';
 import { AdminNav } from '../components';
 import { useLeadStore } from '../store/leadStore';
@@ -44,7 +44,6 @@ export function LeadsAdminPage() {
   const {
     leads,
     addLead,
-    updateLead,
     deleteLead,
     updateLeadStatus,
     assignAgent,
